@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeAlpha Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>📸 My Image Gallery</h1>
+  </header>
+
+
+  <div class="filter-buttons">
+    <button class="btn active" data-filter="all">All</button>
+    <button class="btn" data-filter="nature">Nature</button>
+    <button class="btn" data-filter="travel">Travel</button>
+    <button class="btn" data-filter="food">Food</button>
+  </div>
+
+  
+  <div class="gallery">
+    <div class="gallery-item nature">
+      <img src="images/nature1.jpg" alt="Nature">
+    </div>
+    <div class="gallery-item travel">
+      <img src="images/travel1.jpg" alt="Travel">
+    </div>
+    <div class="gallery-item food">
+      <img src="images/food1.jpg" alt="Food">
+    </div>
+    <div class="gallery-item nature">
+      <img src="images/nature2.jpg" alt="Nature">
+    </div>
+    <div class="gallery-item travel">
+      <img src="images/travel2.jpg" alt="Travel">
+    </div>
+    <div class="gallery-item food">
+      <img src="images/food2.jpg" alt="Food">
+    </div>
+  </div>
+
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="">
+    <div class="navigation">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
